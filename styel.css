@@ -1,0 +1,207 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    text-align: center;
+    background-color: rgb(228, 235, 240);
+}
+
+
+.card{
+    background-color: rgb(29, 29, 129);
+    display: inline-block;
+    width: 70%;
+    border-radius: 20px;
+    margin: 20px;
+    padding: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.card h1{
+    color:#ffffff;
+    font-size: 40px;
+}
+.card p{
+    color: rgb(60, 118, 219);
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 40px;
+}
+.card a{
+    color: aliceblue;
+    background-color:rgb(22, 50, 135);
+    padding: 20px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.me{
+    background-color: #ffffff;
+    display: inline-block;
+    width: 70%;
+    border-radius: 20px;
+    text-align: left;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+    padding: 20px;
+   
+}
+
+.About-me h2{
+     margin: 20px;
+     color: rgb(33, 33, 161);
+     font-size: 25px;
+     font-weight: 800;
+}
+hr{
+    margin-left:20px;
+    margin-right:20px ;
+    padding: .5px;
+    background-color: rgb(6, 130, 255);
+}
+.imge img{
+    margin:30px;
+    float: left;
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+
+}
+.About p{
+    
+   margin: 10px;
+   padding: 20px;
+}
+.About span{
+    color: blue;
+    font-weight: 900;
+}
+.About a{
+    border-radius: 10px;
+    background-color: rgb(33, 33, 161);
+    color: #ffffff;
+    padding: 13px;
+    text-decoration: none;
+    font-weight: 500;
+
+}
+.my-skills{
+    background-color: #ffffff;
+    margin: 30px;
+    display: inline-block;
+    width: 70%;
+    text-align: left;
+    border-radius: 20px;
+    padding: 20px;
+}
+.text h3{
+    margin:20px;
+    color:rgb(33, 33, 161) ;
+    font-weight: 900;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+p{
+    margin: 20px;
+}
+.front-text{
+  width: 100%;
+  
+  
+}
+.text-1{
+    width: 20%;
+    float: left;
+    margin: 15px;
+    padding: 20px;
+    background-color: rgb(239, 239, 245);
+    border-radius: 20px;
+}
+.text-1 h4{
+    color: rgb(27, 27, 155);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.Experience{
+    background-color: #ffffff;
+    display: inline-block;
+    width: 70%;
+    margin: 20px;
+    border-radius: 20px;
+    text-align: left;
+
+}
+
+.Experience h5{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    margin: 20px;
+    color: rgb(27, 27, 155) ;
+}
+.new-work{
+    background-color:#ecf1f7e9 ;
+    margin: 30px;
+    border-left:5px rgb(53, 106, 228) solid;
+    border-radius: 20px;
+    padding: 20px;
+    
+}
+.imge-work img{
+    width: 100px;
+    height: 100px;
+    border-radius: 30%;
+    margin: 20px;
+    float: left;
+}
+.text-work{
+    padding: 20px;
+}
+.text-work h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.text-work span{
+    color:rgb(27, 27, 155) ;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+}
+.titel{
+    margin-top: 20px;
+    font-weight: 900;
+}
+.contact-Me{
+    background-color:rgb(6, 71, 141)  ;
+    display: inline-block;
+    width: 70%;
+    border-radius: 20px;
+    margin: 10px;
+    text-align: left;
+    padding: 20px;
+    color: #ffffff;
+}
+hr{
+    border: 2px ;
+}
+.text-contact h5{
+    margin: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+.text-contact p{
+    margin-bottom: 30px;
+}
+.linke-contact a{
+    background-color:rgb(116, 125, 136);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #ffffff;
+}
